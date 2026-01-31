@@ -1,0 +1,2 @@
+# transchat
+game chat translate
